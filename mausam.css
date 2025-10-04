@@ -1,0 +1,162 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+  color: white;
+  font-weight: 500;
+}
+
+body {
+  background-image: url("assets/mausamIMG.jpeg");
+  width: 100%;
+  height: 100dvh;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+body::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100dvh;
+  background: rgb(0, 0, 0, 0.15);
+  backdrop-filter: blur(15px);
+}
+
+.main-container {
+  width: 300px;
+  height: 496px;
+  z-index: 1;
+  background: linear-gradient(
+    to top,
+    rgb(0, 0, 0, 0.15),
+    rgb(255, 255, 255, 0.15)
+  );
+  border-radius: 2rem;
+  backdrop-filter: blur(2rem);
+  padding: 1.5rem;
+}
+
+/*City Search Input*/
+.input-container {
+  position: relative;
+  margin-bottom: 25px;
+}
+.city-search {
+  width: 100%;
+  padding: 0.5rem;
+  padding-right: 47px;
+  border-radius: 2rem;
+  border: 3px solid transparent;
+  background: rgb(0, 0, 0, 0.15);
+  outline: none;
+  font-weight: 600;
+  color: rgb(255, 255, 255, 0.75);
+  transition: 0.25s border;
+}
+/* For Chrome, Edge, Safari */
+.city-search::-webkit-search-cancel-button {
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.city-search:focus {
+  border: 3px solid rgb(0, 0, 0, 0.15);
+}
+
+.city-search::placeholder {
+  color: rgb(255, 255, 255, 0.75);
+}
+
+.search-btn {
+  position: absolute;
+  right: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: rgb(255, 255, 255, 0.75);
+  display: flex;
+}
+/* Utitlity class */
+.regular-text {
+  font-weight: 200;
+}
+/* EndUtitlity class */
+/* End City Search Input*/
+
+/* Weather Section */
+.weather-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.location-date-info {
+  margin-bottom: 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.location {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.weather-display {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.weather-conditions-info {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 25px;
+}
+
+.conditions-info {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.conditions-info span {
+  font-size: 30px;
+}
+/* End Weather Section */
+
+/* ForeCast Section */
+.forecast-section {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  overflow: scroll;
+}
+.weatherForeCast {
+  min-width: 70px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 10px;
+  align-items: center;
+  border-radius: 12px;
+  background: rgb(255, 255, 255, 0.1);
+}
+
+.weatherForeCast:hover {
+  background: rgb(255, 255, 255, 0.15);
+}
+.forecast-IMG {
+  width: 35px;
+  height: 35px;
+}
+/* End ForeCast Section */
